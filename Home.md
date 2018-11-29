@@ -1,7 +1,8 @@
 # tslint-ban-snippets TODO
 
-* [ ] fix code coverage
+* [x] fix code coverage
 * [ ] publish, consume
+* [ ] update the status in readme.md
 
 ## future
 
