@@ -1,4 +1,4 @@
-**tslint-ban-snippets TODO**
+# tslint-ban-snippets TODO
 
 * [ ] fix code coverage
 * [ ] publish, consume
