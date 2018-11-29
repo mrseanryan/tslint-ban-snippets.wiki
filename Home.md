@@ -2,9 +2,9 @@
 
 * [x] fix code coverage
 * [x] publish, consume
-* [ ] update the status in readme.md
-* [ ] fix readme: `dependencies` is for developing *this* project's code
-* [ ] fix readme: install: `npm install tslint-ban-snippets`
+* [x] update the status in readme.md
+* [x] fix readme: `dependencies` is for developing *this* project's code
+* [x] fix readme: install: `npm install tslint-ban-snippets`
 
 ## improvements
 
