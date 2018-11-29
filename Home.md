@@ -3,6 +3,7 @@
 * [x] fix code coverage
 * [ ] publish, consume
 * [ ] update the status in readme.md
+* [ ] fix readme: `dependencies` is for developing *this* project's code
 
 ## future
 
