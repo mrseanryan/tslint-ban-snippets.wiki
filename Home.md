@@ -5,6 +5,7 @@
 * [x] update the status in readme.md
 * [x] fix readme: `dependencies` is for developing *this* project's code
 * [x] fix readme: install: `npm install tslint-ban-snippets`
+* [ ] rebase the greenkeeper branches. up sem release? (by merging the branch)
 
 ## improvements
 
