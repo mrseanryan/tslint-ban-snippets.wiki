@@ -1,10 +1,14 @@
 # tslint-ban-snippets TODO
 
 * [x] fix code coverage
-* [ ] publish, consume
+* [x] publish, consume
 * [ ] update the status in readme.md
 * [ ] fix readme: `dependencies` is for developing *this* project's code
 * [ ] fix readme: install: `npm install tslint-ban-snippets`
+
+## improvements
+
+* [ ] the 1st node is used which is not ideal - e.g. `return new Promise` for `return void resolve`
 
 ## future
 
