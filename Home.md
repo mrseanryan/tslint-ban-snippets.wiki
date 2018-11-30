@@ -10,7 +10,7 @@
 
 ## improvements
 
-* [ ] the 1st node is used which is not ideal - e.g. `return new Promise` for `return void resolve`
+* [ ] (issue #5) the 1st node is used which is not ideal - e.g. `return new Promise` for `return void resolve`
 
 ## future
 
